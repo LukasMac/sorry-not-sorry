@@ -44,29 +44,6 @@
         background: url("images/violet.png");
         background-size: cover;
       }
-
-      .hero {
-        width: 100%;
-        height: 100vh;
-        background: radial-gradient(circle at center, #f9fe6e 0%, #fd631b 100%);
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        position: relative;
-        overflow: hidden;
-
-        &:after {
-          content: "";
-          position: absolute;
-          left: 0;
-          height: 40px;
-          bottom: -8px;
-          right: 0;
-        }
-      }
     </style>
   </head>
   <body>
@@ -81,6 +58,64 @@
         </div>
       </div>
     </nav>
-    <h1 class="sorrynotsorry">Amigo Ambush</h1>
+    <div class="hero">
+      <div class="rays"></div>
+      <div class="bg"></div>
+      <h1 class="sorrynotsorry">Amigo Ambush</h1>
+      <img src="images/bg-after.svg" alt="" class="bg-after" />
+    </div>
+    <section id="rules" class="content-section">
+      <h2>Rules</h2>
+      <h3>Setup of the game</h3>
+      <ul>
+        <li>Perfect for 2 to 8 players, but if you've got more friends than that, you might need to start a waiting list or consider if they're really all your friends.</li>
+      </ul>
+      <h3>Goal of the game</h3>
+      <p>Be the first player without cards.</p>
+    </section>
+    <section id="about" class="content-section">
+      <h2>About</h2>
+      <div class="section-content">
+        <p>"Amigo Ambush" is a fast-paced, energetic, and hilariously chaotic card game that thrives on playful twists, unexpected turns, and ruining your friendships.</p>
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>🎮 Fun First</h3>
+            <p>Designed to create memorable moments and lots of laughter with friends and family.</p>
+          </div>
+          <div class="feature">
+            <h3>🎲 Easy to Play</h3>
+            <p>Simple rules, endless possibilities. Perfect for 2-8 players, ages 7+.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="content-section">
+      <h2>FAQ</h2>
+      <div class="section-content">
+        <div class="faq-item">
+          <h3>How many players do I need?</h3>
+          <p>The game works best with 2-8 players. More players = more fun!</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is the age range for "Amigo Ambush"?</h3>
+          <p>The game is recommended for ages 7 and up, ensuring fun for kids and adults alike.</p>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Amigo Ambush</h4>
+          <p>A game of awkward honesty and hilarious confessions.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <a href="mailto:hello@sorrynotsorry.game">hello@sorrynotsorry.game</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Amigo Ambush. All rights reserved.</p>
+      </div>
+    </footer>
   </body>
 </html>
