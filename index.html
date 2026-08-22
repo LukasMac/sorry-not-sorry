@@ -11,3 +11,76 @@
       href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&display=swap"
       rel="stylesheet"
     />
+    <style>
+      body {
+        /* --background-color: #fff8e5; */
+        --background-color: #fff;
+        --amber: #ffbf00;
+        --rouge: #d91a21;
+        --turquoise: #3cc1c8;
+        --violet: #953ec6;
+
+        margin: 0;
+        background-color: var(--background-color);
+        font-family: "Baloo Bhaijaan 2", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      .amber {
+        background: url("images/amber.png");
+        background-size: cover;
+      }
+      .rouge {
+        background: url("images/rouge.png");
+        background-size: cover;
+      }
+      .turquoise {
+        background: url("images/turquoise.png");
+        background-size: cover;
+      }
+      .violet {
+        background: url("images/violet.png");
+        background-size: cover;
+      }
+
+      .hero {
+        width: 100%;
+        height: 100vh;
+        background: radial-gradient(circle at center, #f9fe6e 0%, #fd631b 100%);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+
+        &:after {
+          content: "";
+          position: absolute;
+          left: 0;
+          height: 40px;
+          bottom: -8px;
+          right: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="progress-nav">
+      <div class="progress-bar"></div>
+      <div class="nav-content">
+        <span class="nav-logo">Amigo Ambush</span>
+        <div class="nav-links">
+          <a href="#rules" class="nav-link">Rules</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </div>
+      </div>
+    </nav>
+    <h1 class="sorrynotsorry">Amigo Ambush</h1>
+  </body>
+</html>
